@@ -3,13 +3,13 @@
   <!-- Core Hubs & Directories (100% Clean 200 OK Canonical URLs) -->
   <url>
     <loc>https://www.clinicaldermalab.io/</loc>
-    <lastmod>2026-12-06</lastmod>
+    <lastmod>2026-12-07</lastmod>
     <changefreq>daily</changefreq>
     <priority>1.0</priority>
   </url>
   <url>
     <loc>https://www.clinicaldermalab.io/reviews/</loc>
-    <lastmod>2026-12-06</lastmod>
+    <lastmod>2026-12-07</lastmod>
     <changefreq>daily</changefreq>
     <priority>0.95</priority>
   </url>
@@ -283,7 +283,19 @@
   </url>
   <url>
     <loc>https://www.clinicaldermalab.io/reviews/loreal-professionnel-purple-shampoo/</loc>
-    <lastmod>2026-12-06</lastmod>
+    <lastmod>2026-12-07</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.90</priority>
+  </url>
+  <url>
+    <loc>https://www.clinicaldermalab.io/reviews/bold-uniq-purple-hair-mask/</loc>
+    <lastmod>2026-12-07</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.90</priority>
+  </url>
+  <url>
+    <loc>https://www.clinicaldermalab.io/reviews/olaplex-no-4p-purple-shampoo/</loc>
+    <lastmod>2026-12-07</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.90</priority>
   </url>
