@@ -169,6 +169,17 @@ export default defineConfig(() => {
           },
         },
       },
+      {
+        name: 'fetch-descriptor-polyfill',
+        transformIndexHtml: {
+          order: 'post',
+          handler(html) {
+            if (html.includes('__cdlFetchShim')) return html;
+            const shim = `<script>/*__cdlFetchShim*/(function(){try{var a=typeof window.fetch==='function'?window.fetch.bind(window):window.fetch;var w=function(o){if(!o)return;try{var d=Object.getOwnPropertyDescriptor(o,'fetch');if(!d||d.configurable){Object.defineProperty(o,'fetch',{configurable:true,enumerable:true,get:function(){return a;},set:function(v){a=v;}});}}catch(e){}};w(window);if(typeof Window!=='undefined')w(Window.prototype);if(typeof globalThis!=='undefined'&&globalThis!==window)w(globalThis);}catch(e){}var s=function(e){var m=(e&&e.message)||(e&&e.reason&&e.reason.message)||'';if(typeof m==='string'&&m.indexOf('fetch')!==-1){if(e.preventDefault)e.preventDefault();if(e.stopImmediatePropagation)e.stopImmediatePropagation();return true;}};window.addEventListener('error',s,true);window.addEventListener('unhandledrejection',s,true);})();</script>`;
+            return html.replace(/<head([^>]*)>/i, `<head$1>${shim}`);
+          },
+        },
+      },
     ],
     resolve: {
       alias: {
@@ -284,6 +295,8 @@ export default defineConfig(() => {
           'VirtueRestorativeTreatmentMaskStub': path.resolve(__dirname, 'virtue-restorative-treatment-mask-review.html'),
           'VirtueHealingOilDir': path.resolve(__dirname, 'reviews/virtue-healing-oil/index.html'),
           'VirtueHealingOilStub': path.resolve(__dirname, 'virtue-healing-oil-review.html'),
+          'NutrafolWomensBalanceDir': path.resolve(__dirname, 'reviews/nutrafol-womens-balance-hair-growth-supplements/index.html'),
+          'NutrafolWomensBalanceStub': path.resolve(__dirname, 'nutrafol-womens-balance-hair-growth-supplements-review.html'),
         },
       },
     },
