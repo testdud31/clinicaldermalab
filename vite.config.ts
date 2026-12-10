@@ -280,6 +280,8 @@ export default defineConfig(() => {
           'OligoProfessionnelRepairHairMaskStub': path.resolve(__dirname, 'oligo-professionnel-repair-hair-mask-review.html'),
           'OligoProfessionnelBlacklightNourishingShampooDir': path.resolve(__dirname, 'reviews/oligo-professionnel-blacklight-nourishing-shampoo/index.html'),
           'OligoProfessionnelBlacklightNourishingShampooStub': path.resolve(__dirname, 'oligo-professionnel-blacklight-nourishing-shampoo-review.html'),
+          'VirtueRestorativeTreatmentMaskDir': path.resolve(__dirname, 'reviews/virtue-restorative-treatment-mask/index.html'),
+          'VirtueRestorativeTreatmentMaskStub': path.resolve(__dirname, 'virtue-restorative-treatment-mask-review.html'),
         },
       },
     },
