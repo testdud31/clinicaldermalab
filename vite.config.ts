@@ -305,6 +305,8 @@ export default defineConfig(() => {
           'GoldieLocksHydratingSignatureConditionerStub': path.resolve(__dirname, 'goldie-locks-hydrating-signature-conditioner-review.html'),
           'OlaplexWashShineFineHairKitDir': path.resolve(__dirname, 'reviews/olaplex-wash-shine-fine-hair-kit/index.html'),
           'OlaplexWashShineFineHairKitStub': path.resolve(__dirname, 'olaplex-wash-shine-fine-hair-kit-review.html'),
+          'PaulasChoice2BhaLiquidExfoliantDir': path.resolve(__dirname, 'reviews/paulas-choice-2-bha-liquid-exfoliant/index.html'),
+          'PaulasChoice2BhaLiquidExfoliantStub': path.resolve(__dirname, 'paulas-choice-2-bha-liquid-exfoliant-review.html'),
         },
       },
     },
