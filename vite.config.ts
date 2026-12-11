@@ -299,6 +299,8 @@ export default defineConfig(() => {
           'NutrafolWomensBalanceStub': path.resolve(__dirname, 'nutrafol-womens-balance-hair-growth-supplements-review.html'),
           'KerastaseBlondAbsoluPurpleMaskDir': path.resolve(__dirname, 'reviews/kerastase-blond-absolu-purple-hair-mask/index.html'),
           'KerastaseBlondAbsoluPurpleMaskStub': path.resolve(__dirname, 'kerastase-blond-absolu-purple-hair-mask-review.html'),
+          'ShuUemuraUltimateResetHairMaskDir': path.resolve(__dirname, 'reviews/shu-uemura-ultimate-reset-hair-mask/index.html'),
+          'ShuUemuraUltimateResetHairMaskStub': path.resolve(__dirname, 'shu-uemura-ultimate-reset-hair-mask-review.html'),
         },
       },
     },
