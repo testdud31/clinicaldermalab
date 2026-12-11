@@ -3,13 +3,13 @@
   <!-- Core Hubs & Directories (100% Clean 200 OK Canonical URLs) -->
   <url>
     <loc>https://www.clinicaldermalab.io/</loc>
-    <lastmod>2026-12-10</lastmod>
+    <lastmod>2026-12-11</lastmod>
     <changefreq>daily</changefreq>
     <priority>1.0</priority>
   </url>
   <url>
     <loc>https://www.clinicaldermalab.io/reviews/</loc>
-    <lastmod>2026-12-10</lastmod>
+    <lastmod>2026-12-11</lastmod>
     <changefreq>daily</changefreq>
     <priority>0.95</priority>
   </url>
@@ -326,6 +326,12 @@
   <url>
     <loc>https://www.clinicaldermalab.io/reviews/nutrafol-womens-balance-hair-growth-supplements/</loc>
     <lastmod>2026-12-10</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.90</priority>
+  </url>
+  <url>
+    <loc>https://www.clinicaldermalab.io/reviews/kerastase-blond-absolu-purple-hair-mask/</loc>
+    <lastmod>2026-12-11</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.90</priority>
   </url>

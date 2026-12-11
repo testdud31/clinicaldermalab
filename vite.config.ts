@@ -297,6 +297,8 @@ export default defineConfig(() => {
           'VirtueHealingOilStub': path.resolve(__dirname, 'virtue-healing-oil-review.html'),
           'NutrafolWomensBalanceDir': path.resolve(__dirname, 'reviews/nutrafol-womens-balance-hair-growth-supplements/index.html'),
           'NutrafolWomensBalanceStub': path.resolve(__dirname, 'nutrafol-womens-balance-hair-growth-supplements-review.html'),
+          'KerastaseBlondAbsoluPurpleMaskDir': path.resolve(__dirname, 'reviews/kerastase-blond-absolu-purple-hair-mask/index.html'),
+          'KerastaseBlondAbsoluPurpleMaskStub': path.resolve(__dirname, 'kerastase-blond-absolu-purple-hair-mask-review.html'),
         },
       },
     },
