@@ -303,6 +303,8 @@ export default defineConfig(() => {
           'ShuUemuraUltimateResetHairMaskStub': path.resolve(__dirname, 'shu-uemura-ultimate-reset-hair-mask-review.html'),
           'GoldieLocksHydratingSignatureConditionerDir': path.resolve(__dirname, 'reviews/goldie-locks-hydrating-signature-conditioner/index.html'),
           'GoldieLocksHydratingSignatureConditionerStub': path.resolve(__dirname, 'goldie-locks-hydrating-signature-conditioner-review.html'),
+          'OlaplexWashShineFineHairKitDir': path.resolve(__dirname, 'reviews/olaplex-wash-shine-fine-hair-kit/index.html'),
+          'OlaplexWashShineFineHairKitStub': path.resolve(__dirname, 'olaplex-wash-shine-fine-hair-kit-review.html'),
         },
       },
     },
