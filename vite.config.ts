@@ -19,7 +19,7 @@ export default defineConfig(() => {
             const rawHost = (req.headers['x-forwarded-host'] as string) || req.headers.host || '';
             const hostname = rawHost.split(',')[0].trim().split(':')[0];
             if (hostname === 'clinicaldermalab.ai.studio' || hostname.endsWith('.clinicaldermalab.ai.studio')) {
-              res.writeHead(301, { Location: `https://clinicaldermalab.io${req.url || ''}` });
+              res.writeHead(301, { Location: `https://www.clinicaldermalab.io${req.url || ''}` });
               res.end();
               return;
             }
@@ -76,7 +76,7 @@ export default defineConfig(() => {
             const rawHost = (req.headers['x-forwarded-host'] as string) || req.headers.host || '';
             const hostname = rawHost.split(',')[0].trim().split(':')[0];
             if (hostname === 'clinicaldermalab.ai.studio' || hostname.endsWith('.clinicaldermalab.ai.studio')) {
-              res.writeHead(301, { Location: `https://clinicaldermalab.io${req.url || ''}` });
+              res.writeHead(301, { Location: `https://www.clinicaldermalab.io${req.url || ''}` });
               res.end();
               return;
             }
