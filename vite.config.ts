@@ -301,6 +301,8 @@ export default defineConfig(() => {
           'KerastaseBlondAbsoluPurpleMaskStub': path.resolve(__dirname, 'kerastase-blond-absolu-purple-hair-mask-review.html'),
           'ShuUemuraUltimateResetHairMaskDir': path.resolve(__dirname, 'reviews/shu-uemura-ultimate-reset-hair-mask/index.html'),
           'ShuUemuraUltimateResetHairMaskStub': path.resolve(__dirname, 'shu-uemura-ultimate-reset-hair-mask-review.html'),
+          'GoldieLocksHydratingSignatureConditionerDir': path.resolve(__dirname, 'reviews/goldie-locks-hydrating-signature-conditioner/index.html'),
+          'GoldieLocksHydratingSignatureConditionerStub': path.resolve(__dirname, 'goldie-locks-hydrating-signature-conditioner-review.html'),
         },
       },
     },
