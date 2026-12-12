@@ -307,6 +307,8 @@ export default defineConfig(() => {
           'OlaplexWashShineFineHairKitStub': path.resolve(__dirname, 'olaplex-wash-shine-fine-hair-kit-review.html'),
           'PaulasChoice2BhaLiquidExfoliantDir': path.resolve(__dirname, 'reviews/paulas-choice-2-bha-liquid-exfoliant/index.html'),
           'PaulasChoice2BhaLiquidExfoliantStub': path.resolve(__dirname, 'paulas-choice-2-bha-liquid-exfoliant-review.html'),
+          'TatchaIndigoOvernightRepairDir': path.resolve(__dirname, 'reviews/tatcha-indigo-overnight-repair/index.html'),
+          'TatchaIndigoOvernightRepairStub': path.resolve(__dirname, 'tatcha-indigo-overnight-repair-review.html'),
         },
       },
     },
