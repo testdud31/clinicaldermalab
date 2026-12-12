@@ -47,7 +47,7 @@
     <priority>0.90</priority>
   </url>
 
-  <!-- Clinical Dermatology & Trichology Product Reviews (49 Canonical URLs) -->
+  <!-- Clinical Dermatology & Trichology Product Reviews (50 Canonical URLs) -->
   <url>
     <loc>https://www.clinicaldermalab.io/reviews/alastin-hydratint-pro-mineral-sunscreen-spf-36/</loc>
     <lastmod>2026-11-20</lastmod>
@@ -193,6 +193,21 @@
     <priority>0.90</priority>
     <image:image>
       <image:loc>https://www.clinicaldermalab.io/images/eltamd-am-restore-bottle.jpg</image:loc>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://www.clinicaldermalab.io/reviews/first-aid-beauty-hydrate-depuff-eye-cream/</loc>
+    <lastmod>2026-12-12</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.90</priority>
+    <image:image>
+      <image:loc>https://www.clinicaldermalab.io/images/fab-hydrate-depuff-eye-cream-tube.jpg</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.clinicaldermalab.io/images/fab-eye-cream-texture-swatch.jpg</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.clinicaldermalab.io/images/fab-caffeine-periorbital-diagram.jpg</image:loc>
     </image:image>
   </url>
   <url>

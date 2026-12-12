@@ -309,6 +309,8 @@ export default defineConfig(() => {
           'PaulasChoice2BhaLiquidExfoliantStub': path.resolve(__dirname, 'paulas-choice-2-bha-liquid-exfoliant-review.html'),
           'TatchaIndigoOvernightRepairDir': path.resolve(__dirname, 'reviews/tatcha-indigo-overnight-repair/index.html'),
           'TatchaIndigoOvernightRepairStub': path.resolve(__dirname, 'tatcha-indigo-overnight-repair-review.html'),
+          'FirstAidBeautyHydrateDepuffEyeCreamDir': path.resolve(__dirname, 'reviews/first-aid-beauty-hydrate-depuff-eye-cream/index.html'),
+          'FirstAidBeautyHydrateDepuffEyeCreamStub': path.resolve(__dirname, 'first-aid-beauty-hydrate-depuff-eye-cream-review.html'),
         },
       },
     },
