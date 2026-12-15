@@ -6,13 +6,13 @@
   <!-- Core Hubs & Directories (Indexable 200 OK Canonical URLs) -->
   <url>
     <loc>https://www.clinicaldermalab.io/</loc>
-    <lastmod>2026-12-12</lastmod>
+    <lastmod>2026-12-15</lastmod>
     <changefreq>daily</changefreq>
     <priority>1.00</priority>
   </url>
   <url>
     <loc>https://www.clinicaldermalab.io/reviews/</loc>
-    <lastmod>2026-12-12</lastmod>
+    <lastmod>2026-12-15</lastmod>
     <changefreq>daily</changefreq>
     <priority>0.95</priority>
   </url>
@@ -47,7 +47,7 @@
     <priority>0.90</priority>
   </url>
 
-  <!-- Clinical Dermatology & Trichology Product Reviews (50 Canonical URLs) -->
+  <!-- Clinical Dermatology & Trichology Product Reviews (54 Canonical URLs) -->
   <url>
     <loc>https://www.clinicaldermalab.io/reviews/alastin-hydratint-pro-mineral-sunscreen-spf-36/</loc>
     <lastmod>2026-11-20</lastmod>
@@ -139,6 +139,21 @@
     <priority>0.90</priority>
     <image:image>
       <image:loc>https://www.clinicaldermalab.io/images/colorescience-flex-bottle.jpg</image:loc>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://www.clinicaldermalab.io/reviews/dr-squatch-natural-body-wash/</loc>
+    <lastmod>2026-12-15</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.90</priority>
+    <image:image>
+      <image:loc>https://www.clinicaldermalab.io/images/dr-squatch-body-wash-duo.jpg</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.clinicaldermalab.io/images/dr-squatch-lather-texture-swatch.jpg</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.clinicaldermalab.io/images/dr-squatch-saponified-soap-diagram.jpg</image:loc>
     </image:image>
   </url>
   <url>
@@ -236,6 +251,36 @@
     <lastmod>2026-11-19</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.90</priority>
+  </url>
+  <url>
+    <loc>https://www.clinicaldermalab.io/reviews/is-clinical-cleansing-complex/</loc>
+    <lastmod>2026-12-15</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.90</priority>
+    <image:image>
+      <image:loc>https://www.clinicaldermalab.io/images/is-clinical-cleansing-complex-bottle.jpg</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.clinicaldermalab.io/images/is-clinical-clear-gel-swatch.jpg</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.clinicaldermalab.io/images/is-clinical-bio-surfactant-diagram.jpg</image:loc>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://www.clinicaldermalab.io/reviews/jack-black-all-over-wash-face-hair-body/</loc>
+    <lastmod>2026-12-15</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.90</priority>
+    <image:image>
+      <image:loc>https://www.clinicaldermalab.io/images/jack-black-all-over-wash-bottle.jpg</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.clinicaldermalab.io/images/jack-black-lather-texture-swatch.jpg</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.clinicaldermalab.io/images/jack-black-surfactant-barrier-diagram.jpg</image:loc>
+    </image:image>
   </url>
   <url>
     <loc>https://www.clinicaldermalab.io/reviews/jiyu-korean-snail-mucin-toner-pads/</loc>
@@ -517,6 +562,21 @@
     </image:image>
     <image:image>
       <image:loc>https://www.clinicaldermalab.io/images/virtue-restorative-mask-results.jpg</image:loc>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://www.clinicaldermalab.io/reviews/whish-coconut-milk-verbena-exfoliating-foot-mask/</loc>
+    <lastmod>2026-12-15</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.90</priority>
+    <image:image>
+      <image:loc>https://www.clinicaldermalab.io/images/whish-exfoliating-foot-mask-tube.jpg</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.clinicaldermalab.io/images/whish-foot-mask-texture-swatch.jpg</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.clinicaldermalab.io/images/whish-heel-exfoliation-diagram.jpg</image:loc>
     </image:image>
   </url>
   <url>
