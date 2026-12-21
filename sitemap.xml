@@ -313,6 +313,21 @@
     <priority>0.85</priority>
   </url>
   <url>
+    <loc>https://www.clinicaldermalab.io/reviews/koriderm-time-reverse-neck-cream/</loc>
+    <lastmod>2026-12-21</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.90</priority>
+    <image:image>
+      <image:loc>https://www.clinicaldermalab.io/images/koriderm-time-reverse-neck-cream-tube.jpg</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.clinicaldermalab.io/images/koriderm-neck-cream-texture-swatch.jpg</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.clinicaldermalab.io/images/koriderm-peptide-ceramide-diagram.jpg</image:loc>
+    </image:image>
+  </url>
+  <url>
     <loc>https://www.clinicaldermalab.io/reviews/la-roche-posay-toleriane-double-repair/</loc>
     <lastmod>2026-11-12</lastmod>
     <changefreq>weekly</changefreq>
@@ -479,6 +494,21 @@
     <lastmod>2026-11-18</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.85</priority>
+  </url>
+  <url>
+    <loc>https://www.clinicaldermalab.io/reviews/revision-skincare-nectifirm-advanced/</loc>
+    <lastmod>2026-12-21</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.90</priority>
+    <image:image>
+      <image:loc>https://www.clinicaldermalab.io/images/revision-nectifirm-advanced-bottle.jpg</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.clinicaldermalab.io/images/revision-nectifirm-texture-swatch.jpg</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.clinicaldermalab.io/images/revision-nectifirm-peptide-diagram.jpg</image:loc>
+    </image:image>
   </url>
   <url>
     <loc>https://www.clinicaldermalab.io/reviews/shu-uemura-ultimate-reset-hair-mask/</loc>
