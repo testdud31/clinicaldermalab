@@ -247,6 +247,21 @@
     <priority>0.85</priority>
   </url>
   <url>
+    <loc>https://www.clinicaldermalab.io/reviews/frankly-pore-perfecting-set/</loc>
+    <lastmod>2026-12-29</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://www.clinicaldermalab.io/images/frankly-pore-perfecting-set.jpg</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.clinicaldermalab.io/images/frankly-pore-set-texture-swatch.jpg</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.clinicaldermalab.io/images/frankly-pore-refining-mechanism-diagram.jpg</image:loc>
+    </image:image>
+  </url>
+  <url>
     <loc>https://www.clinicaldermalab.io/reviews/goldie-locks-hydrating-signature-conditioner/</loc>
     <lastmod>2026-12-11</lastmod>
     <changefreq>weekly</changefreq>

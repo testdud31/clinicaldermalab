@@ -337,6 +337,8 @@ export default defineConfig(() => {
           'NutrafolStrandDefenderConditionerStub': path.resolve(__dirname, 'nutrafol-strand-defender-conditioner-review.html'),
           'DalbaWhiteTruffleSpraySerumDir': path.resolve(__dirname, 'reviews/d-alba-white-truffle-first-spray-serum/index.html'),
           'DalbaWhiteTruffleSpraySerumStub': path.resolve(__dirname, 'd-alba-white-truffle-first-spray-serum-review.html'),
+          'FranklyPorePerfectingSetDir': path.resolve(__dirname, 'reviews/frankly-pore-perfecting-set/index.html'),
+          'FranklyPorePerfectingSetStub': path.resolve(__dirname, 'frankly-pore-perfecting-set-review.html'),
         },
       },
     },
