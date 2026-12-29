@@ -343,6 +343,8 @@ export default defineConfig(() => {
           'WnpHyaluronicAcidAmpoulesStub': path.resolve(__dirname, 'wnp-3-hyaluronic-acid-serum-ampoules-review.html'),
           'MeditherapyRetinalSkinBoosterDir': path.resolve(__dirname, 'reviews/meditherapy-retinal-skin-booster-serum/index.html'),
           'MeditherapyRetinalSkinBoosterStub': path.resolve(__dirname, 'meditherapy-retinal-skin-booster-serum-review.html'),
+          'NoblePanaceaAbsoluteSerumDir': path.resolve(__dirname, 'reviews/noble-panacea-the-absolute-intense-renewal-serum/index.html'),
+          'NoblePanaceaAbsoluteSerumStub': path.resolve(__dirname, 'noble-panacea-the-absolute-intense-renewal-serum-review.html'),
         },
       },
     },
