@@ -394,6 +394,21 @@
     <priority>0.90</priority>
   </url>
   <url>
+    <loc>https://www.clinicaldermalab.io/reviews/meditherapy-retinal-skin-booster-serum/</loc>
+    <lastmod>2026-12-29</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.85</priority>
+    <image:image>
+      <image:loc>https://www.clinicaldermalab.io/images/meditherapy-retinal-serum-bottle.jpg</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.clinicaldermalab.io/images/meditherapy-retinal-serum-swatch.jpg</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.clinicaldermalab.io/images/meditherapy-retinal-liposome-diagram.jpg</image:loc>
+    </image:image>
+  </url>
+  <url>
     <loc>https://www.clinicaldermalab.io/reviews/nutrafol-strand-defender-conditioner/</loc>
     <lastmod>2026-12-26</lastmod>
     <changefreq>monthly</changefreq>

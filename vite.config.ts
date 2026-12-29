@@ -341,6 +341,8 @@ export default defineConfig(() => {
           'FranklyPorePerfectingSetStub': path.resolve(__dirname, 'frankly-pore-perfecting-set-review.html'),
           'WnpHyaluronicAcidAmpoulesDir': path.resolve(__dirname, 'reviews/wnp-3-hyaluronic-acid-serum-ampoules/index.html'),
           'WnpHyaluronicAcidAmpoulesStub': path.resolve(__dirname, 'wnp-3-hyaluronic-acid-serum-ampoules-review.html'),
+          'MeditherapyRetinalSkinBoosterDir': path.resolve(__dirname, 'reviews/meditherapy-retinal-skin-booster-serum/index.html'),
+          'MeditherapyRetinalSkinBoosterStub': path.resolve(__dirname, 'meditherapy-retinal-skin-booster-serum-review.html'),
         },
       },
     },
