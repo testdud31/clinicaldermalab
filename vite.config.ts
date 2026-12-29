@@ -339,6 +339,8 @@ export default defineConfig(() => {
           'DalbaWhiteTruffleSpraySerumStub': path.resolve(__dirname, 'd-alba-white-truffle-first-spray-serum-review.html'),
           'FranklyPorePerfectingSetDir': path.resolve(__dirname, 'reviews/frankly-pore-perfecting-set/index.html'),
           'FranklyPorePerfectingSetStub': path.resolve(__dirname, 'frankly-pore-perfecting-set-review.html'),
+          'WnpHyaluronicAcidAmpoulesDir': path.resolve(__dirname, 'reviews/wnp-3-hyaluronic-acid-serum-ampoules/index.html'),
+          'WnpHyaluronicAcidAmpoulesStub': path.resolve(__dirname, 'wnp-3-hyaluronic-acid-serum-ampoules-review.html'),
         },
       },
     },
