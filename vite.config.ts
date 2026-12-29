@@ -345,6 +345,8 @@ export default defineConfig(() => {
           'MeditherapyRetinalSkinBoosterStub': path.resolve(__dirname, 'meditherapy-retinal-skin-booster-serum-review.html'),
           'NoblePanaceaAbsoluteSerumDir': path.resolve(__dirname, 'reviews/noble-panacea-the-absolute-intense-renewal-serum/index.html'),
           'NoblePanaceaAbsoluteSerumStub': path.resolve(__dirname, 'noble-panacea-the-absolute-intense-renewal-serum-review.html'),
+          'ApBeautyRetrinitySerumDir': path.resolve(__dirname, 'reviews/ap-beauty-prime-reserve-retrinity-serum/index.html'),
+          'ApBeautyRetrinitySerumStub': path.resolve(__dirname, 'ap-beauty-prime-reserve-retrinity-serum-review.html'),
         },
       },
     },
