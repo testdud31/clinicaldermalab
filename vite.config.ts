@@ -347,6 +347,8 @@ export default defineConfig(() => {
           'NoblePanaceaAbsoluteSerumStub': path.resolve(__dirname, 'noble-panacea-the-absolute-intense-renewal-serum-review.html'),
           'ApBeautyRetrinitySerumDir': path.resolve(__dirname, 'reviews/ap-beauty-prime-reserve-retrinity-serum/index.html'),
           'ApBeautyRetrinitySerumStub': path.resolve(__dirname, 'ap-beauty-prime-reserve-retrinity-serum-review.html'),
+          'CelimaxRetinalShotDir': path.resolve(__dirname, 'reviews/celimax-the-vita-a-retinal-shot-tightening-booster/index.html'),
+          'CelimaxRetinalShotStub': path.resolve(__dirname, 'celimax-the-vita-a-retinal-shot-tightening-booster-review.html'),
         },
       },
     },
