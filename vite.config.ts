@@ -351,6 +351,8 @@ export default defineConfig(() => {
           'CelimaxRetinalShotStub': path.resolve(__dirname, 'celimax-the-vita-a-retinal-shot-tightening-booster-review.html'),
           'VtPdrnEssence100Dir': path.resolve(__dirname, 'reviews/vt-cosmetics-pdrn-essence-100/index.html'),
           'VtPdrnEssence100Stub': path.resolve(__dirname, 'vt-cosmetics-pdrn-essence-100-review.html'),
+          'EclatRetinolSerumDir': path.resolve(__dirname, 'reviews/eclat-skincare-renewing-retinol-serum/index.html'),
+          'EclatRetinolSerumStub': path.resolve(__dirname, 'eclat-skincare-renewing-retinol-serum-review.html'),
         },
       },
     },

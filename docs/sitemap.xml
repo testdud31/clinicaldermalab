@@ -47,7 +47,7 @@
     <priority>0.90</priority>
   </url>
 
-  <!-- Clinical Dermatology & Trichology Product Reviews (70 Canonical URLs) -->
+  <!-- Clinical Dermatology & Trichology Product Reviews (71 Canonical URLs) -->
   <url>
     <loc>https://www.clinicaldermalab.io/reviews/alastin-hydratint-pro-mineral-sunscreen-spf-36/</loc>
     <lastmod>2026-11-20</lastmod>
@@ -199,6 +199,21 @@
     </image:image>
     <image:image>
       <image:loc>https://www.clinicaldermalab.io/images/dr-squatch-saponified-soap-diagram.jpg</image:loc>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://www.clinicaldermalab.io/reviews/eclat-skincare-renewing-retinol-serum/</loc>
+    <lastmod>2027-01-01</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.90</priority>
+    <image:image>
+      <image:loc>https://www.clinicaldermalab.io/images/eclat-retinol-serum-bottle.jpg</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.clinicaldermalab.io/images/eclat-retinol-serum-swatch.jpg</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.clinicaldermalab.io/images/eclat-retinol-botanical-diagram.jpg</image:loc>
     </image:image>
   </url>
   <url>
