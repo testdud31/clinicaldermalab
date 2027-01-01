@@ -349,6 +349,8 @@ export default defineConfig(() => {
           'ApBeautyRetrinitySerumStub': path.resolve(__dirname, 'ap-beauty-prime-reserve-retrinity-serum-review.html'),
           'CelimaxRetinalShotDir': path.resolve(__dirname, 'reviews/celimax-the-vita-a-retinal-shot-tightening-booster/index.html'),
           'CelimaxRetinalShotStub': path.resolve(__dirname, 'celimax-the-vita-a-retinal-shot-tightening-booster-review.html'),
+          'VtPdrnEssence100Dir': path.resolve(__dirname, 'reviews/vt-cosmetics-pdrn-essence-100/index.html'),
+          'VtPdrnEssence100Stub': path.resolve(__dirname, 'vt-cosmetics-pdrn-essence-100-review.html'),
         },
       },
     },

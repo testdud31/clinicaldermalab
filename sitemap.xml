@@ -47,7 +47,7 @@
     <priority>0.90</priority>
   </url>
 
-  <!-- Clinical Dermatology & Trichology Product Reviews (69 Canonical URLs) -->
+  <!-- Clinical Dermatology & Trichology Product Reviews (70 Canonical URLs) -->
   <url>
     <loc>https://www.clinicaldermalab.io/reviews/alastin-hydratint-pro-mineral-sunscreen-spf-36/</loc>
     <lastmod>2026-11-20</lastmod>
@@ -772,6 +772,21 @@
     </image:image>
     <image:image>
       <image:loc>https://www.clinicaldermalab.io/images/virtue-restorative-mask-results.jpg</image:loc>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://www.clinicaldermalab.io/reviews/vt-cosmetics-pdrn-essence-100/</loc>
+    <lastmod>2027-01-01</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.85</priority>
+    <image:image>
+      <image:loc>https://www.clinicaldermalab.io/images/vt-pdrn-essence-100-bottle.jpg</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.clinicaldermalab.io/images/vt-pdrn-essence-100-swatch.jpg</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.clinicaldermalab.io/images/vt-phyto-pdrn-barrier-diagram.jpg</image:loc>
     </image:image>
   </url>
   <url>
