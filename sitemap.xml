@@ -47,7 +47,7 @@
     <priority>0.90</priority>
   </url>
 
-  <!-- Clinical Dermatology & Trichology Product Reviews (73 Canonical URLs) -->
+  <!-- Clinical Dermatology & Trichology Product Reviews (74 Canonical URLs) -->
   <url>
     <loc>https://www.clinicaldermalab.io/reviews/alastin-hydratint-pro-mineral-sunscreen-spf-36/</loc>
     <lastmod>2026-11-20</lastmod>
@@ -662,6 +662,22 @@
       <image:loc>https://www.clinicaldermalab.io/images/r-co-bleu-blonded-cuticle-diagram.jpg</image:loc>
     </image:image>
   </url>
+  <url>
+    <loc>https://www.clinicaldermalab.io/reviews/redken-acidic-grow-full-system-scalp-hair-serum/</loc>
+    <lastmod>2027-01-01</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.90</priority>
+    <image:image>
+      <image:loc>https://www.clinicaldermalab.io/images/redken-acidic-grow-full-bottle.jpg</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.clinicaldermalab.io/images/redken-acidic-grow-full-swatch.jpg</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.clinicaldermalab.io/images/redken-scalp-follicle-diagram.jpg</image:loc>
+    </image:image>
+  </url>
+
   <url>
     <loc>https://www.clinicaldermalab.io/reviews/revision-skincare-nectifirm-advanced/</loc>
     <lastmod>2026-12-21</lastmod>

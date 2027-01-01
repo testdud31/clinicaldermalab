@@ -357,6 +357,8 @@ export default defineConfig(() => {
           'CellFusionCVitaShotStub': path.resolve(__dirname, 'cell-fusion-c-toning-c-vita-shot-ampoule-review.html'),
           'LorealLumiLeGlowDir': path.resolve(__dirname, 'reviews/loreal-paris-lumi-le-glow-skin-tint/index.html'),
           'LorealLumiLeGlowStub': path.resolve(__dirname, 'loreal-paris-lumi-le-glow-skin-tint-review.html'),
+          'RedkenAcidicGrowFullDir': path.resolve(__dirname, 'reviews/redken-acidic-grow-full-system-scalp-hair-serum/index.html'),
+          'RedkenAcidicGrowFullStub': path.resolve(__dirname, 'redken-acidic-grow-full-system-scalp-hair-serum-review.html'),
         },
       },
     },
