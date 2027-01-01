@@ -47,7 +47,7 @@
     <priority>0.90</priority>
   </url>
 
-  <!-- Clinical Dermatology & Trichology Product Reviews (71 Canonical URLs) -->
+  <!-- Clinical Dermatology & Trichology Product Reviews (72 Canonical URLs) -->
   <url>
     <loc>https://www.clinicaldermalab.io/reviews/alastin-hydratint-pro-mineral-sunscreen-spf-36/</loc>
     <lastmod>2026-11-20</lastmod>
@@ -147,6 +147,22 @@
       <image:loc>https://www.clinicaldermalab.io/images/celimax-ashot-spicule-diagram.jpg</image:loc>
     </image:image>
   </url>
+  <url>
+    <loc>https://www.clinicaldermalab.io/reviews/cell-fusion-c-toning-c-vita-shot-ampoule/</loc>
+    <lastmod>2027-01-01</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.90</priority>
+    <image:image>
+      <image:loc>https://www.clinicaldermalab.io/images/cell-fusion-c-vita-shot-bottle.jpg</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.clinicaldermalab.io/images/cell-fusion-c-vita-shot-swatch.jpg</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.clinicaldermalab.io/images/cell-fusion-c-spicule-diagram.jpg</image:loc>
+    </image:image>
+  </url>
+
   <url>
     <loc>https://www.clinicaldermalab.io/reviews/cetaphil-extra-gentle-daily-scrub/</loc>
     <lastmod>2026-11-12</lastmod>

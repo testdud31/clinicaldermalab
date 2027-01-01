@@ -353,6 +353,8 @@ export default defineConfig(() => {
           'VtPdrnEssence100Stub': path.resolve(__dirname, 'vt-cosmetics-pdrn-essence-100-review.html'),
           'EclatRetinolSerumDir': path.resolve(__dirname, 'reviews/eclat-skincare-renewing-retinol-serum/index.html'),
           'EclatRetinolSerumStub': path.resolve(__dirname, 'eclat-skincare-renewing-retinol-serum-review.html'),
+          'CellFusionCVitaShotDir': path.resolve(__dirname, 'reviews/cell-fusion-c-toning-c-vita-shot-ampoule/index.html'),
+          'CellFusionCVitaShotStub': path.resolve(__dirname, 'cell-fusion-c-toning-c-vita-shot-ampoule-review.html'),
         },
       },
     },
