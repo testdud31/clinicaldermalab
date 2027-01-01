@@ -47,7 +47,7 @@
     <priority>0.90</priority>
   </url>
 
-  <!-- Clinical Dermatology & Trichology Product Reviews (72 Canonical URLs) -->
+  <!-- Clinical Dermatology & Trichology Product Reviews (73 Canonical URLs) -->
   <url>
     <loc>https://www.clinicaldermalab.io/reviews/alastin-hydratint-pro-mineral-sunscreen-spf-36/</loc>
     <lastmod>2026-11-20</lastmod>
@@ -424,6 +424,22 @@
     <changefreq>weekly</changefreq>
     <priority>0.90</priority>
   </url>
+  <url>
+    <loc>https://www.clinicaldermalab.io/reviews/loreal-paris-lumi-le-glow-skin-tint/</loc>
+    <lastmod>2027-01-01</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.90</priority>
+    <image:image>
+      <image:loc>https://www.clinicaldermalab.io/images/loreal-lumi-le-glow-tint-tube.jpg</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.clinicaldermalab.io/images/loreal-lumi-le-glow-tint-swatch.jpg</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.clinicaldermalab.io/images/loreal-lumi-le-glow-optics-diagram.jpg</image:loc>
+    </image:image>
+  </url>
+
   <url>
     <loc>https://www.clinicaldermalab.io/reviews/loreal-professionnel-purple-shampoo/</loc>
     <lastmod>2026-12-07</lastmod>

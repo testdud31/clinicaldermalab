@@ -355,6 +355,8 @@ export default defineConfig(() => {
           'EclatRetinolSerumStub': path.resolve(__dirname, 'eclat-skincare-renewing-retinol-serum-review.html'),
           'CellFusionCVitaShotDir': path.resolve(__dirname, 'reviews/cell-fusion-c-toning-c-vita-shot-ampoule/index.html'),
           'CellFusionCVitaShotStub': path.resolve(__dirname, 'cell-fusion-c-toning-c-vita-shot-ampoule-review.html'),
+          'LorealLumiLeGlowDir': path.resolve(__dirname, 'reviews/loreal-paris-lumi-le-glow-skin-tint/index.html'),
+          'LorealLumiLeGlowStub': path.resolve(__dirname, 'loreal-paris-lumi-le-glow-skin-tint-review.html'),
         },
       },
     },
