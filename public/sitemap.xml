@@ -6,13 +6,13 @@
   <!-- Core Hubs & Directories (Indexable 200 OK Canonical URLs) -->
   <url>
     <loc>https://www.clinicaldermalab.io/</loc>
-    <lastmod>2027-01-01</lastmod>
+    <lastmod>2027-01-02</lastmod>
     <changefreq>daily</changefreq>
     <priority>1.00</priority>
   </url>
   <url>
     <loc>https://www.clinicaldermalab.io/reviews/</loc>
-    <lastmod>2027-01-01</lastmod>
+    <lastmod>2027-01-02</lastmod>
     <changefreq>daily</changefreq>
     <priority>0.95</priority>
   </url>
@@ -47,7 +47,7 @@
     <priority>0.90</priority>
   </url>
 
-  <!-- Clinical Dermatology & Trichology Product Reviews (74 Canonical URLs) -->
+  <!-- Clinical Dermatology & Trichology Product Reviews (75 Canonical URLs) -->
   <url>
     <loc>https://www.clinicaldermalab.io/reviews/alastin-hydratint-pro-mineral-sunscreen-spf-36/</loc>
     <lastmod>2026-11-20</lastmod>
@@ -723,6 +723,22 @@
       <image:loc>https://www.clinicaldermalab.io/images/shu-uemura-overnight-serum-diagram.jpg</image:loc>
     </image:image>
   </url>
+  <url>
+    <loc>https://www.clinicaldermalab.io/reviews/skinmedica-tns-advanced-plus-serum/</loc>
+    <lastmod>2027-01-02</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.90</priority>
+    <image:image>
+      <image:loc>https://www.clinicaldermalab.io/images/skinmedica-tns-advanced-bottle.jpg</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.clinicaldermalab.io/images/skinmedica-tns-advanced-swatch.jpg</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.clinicaldermalab.io/images/skinmedica-growth-factor-diagram.jpg</image:loc>
+    </image:image>
+  </url>
+
   <url>
     <loc>https://www.clinicaldermalab.io/reviews/tatcha-indigo-overnight-repair/</loc>
     <lastmod>2026-12-12</lastmod>

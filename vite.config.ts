@@ -359,6 +359,8 @@ export default defineConfig(() => {
           'LorealLumiLeGlowStub': path.resolve(__dirname, 'loreal-paris-lumi-le-glow-skin-tint-review.html'),
           'RedkenAcidicGrowFullDir': path.resolve(__dirname, 'reviews/redken-acidic-grow-full-system-scalp-hair-serum/index.html'),
           'RedkenAcidicGrowFullStub': path.resolve(__dirname, 'redken-acidic-grow-full-system-scalp-hair-serum-review.html'),
+          'SkinMedicaTnsAdvancedDir': path.resolve(__dirname, 'reviews/skinmedica-tns-advanced-plus-serum/index.html'),
+          'SkinMedicaTnsAdvancedStub': path.resolve(__dirname, 'skinmedica-tns-advanced-plus-serum-review.html'),
         },
       },
     },
