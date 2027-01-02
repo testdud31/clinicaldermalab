@@ -47,7 +47,7 @@
     <priority>0.90</priority>
   </url>
 
-  <!-- Clinical Dermatology & Trichology Product Reviews (75 Canonical URLs) -->
+  <!-- Clinical Dermatology & Trichology Product Reviews (76 Canonical URLs) -->
   <url>
     <loc>https://www.clinicaldermalab.io/reviews/alastin-hydratint-pro-mineral-sunscreen-spf-36/</loc>
     <lastmod>2026-11-20</lastmod>
@@ -723,6 +723,22 @@
       <image:loc>https://www.clinicaldermalab.io/images/shu-uemura-overnight-serum-diagram.jpg</image:loc>
     </image:image>
   </url>
+  <url>
+    <loc>https://www.clinicaldermalab.io/reviews/skin1004-hyalu-cica-water-fit-sun-serum-uv/</loc>
+    <lastmod>2027-01-02</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.90</priority>
+    <image:image>
+      <image:loc>https://www.clinicaldermalab.io/images/skin1004-hyalu-cica-spf-tube.jpg</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.clinicaldermalab.io/images/skin1004-hyalu-cica-spf-swatch.jpg</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.clinicaldermalab.io/images/skin1004-uv-filter-diagram.jpg</image:loc>
+    </image:image>
+  </url>
+
   <url>
     <loc>https://www.clinicaldermalab.io/reviews/skinmedica-tns-advanced-plus-serum/</loc>
     <lastmod>2027-01-02</lastmod>

@@ -361,6 +361,8 @@ export default defineConfig(() => {
           'RedkenAcidicGrowFullStub': path.resolve(__dirname, 'redken-acidic-grow-full-system-scalp-hair-serum-review.html'),
           'SkinMedicaTnsAdvancedDir': path.resolve(__dirname, 'reviews/skinmedica-tns-advanced-plus-serum/index.html'),
           'SkinMedicaTnsAdvancedStub': path.resolve(__dirname, 'skinmedica-tns-advanced-plus-serum-review.html'),
+          'Skin1004HyaluCicaSpfDir': path.resolve(__dirname, 'reviews/skin1004-hyalu-cica-water-fit-sun-serum-uv/index.html'),
+          'Skin1004HyaluCicaSpfStub': path.resolve(__dirname, 'skin1004-hyalu-cica-water-fit-sun-serum-uv-review.html'),
         },
       },
     },
